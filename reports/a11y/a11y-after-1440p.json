@@ -1,0 +1,3973 @@
+{
+ "profile": "1440p",
+ "captures": [
+  {
+   "capture": "settings-overlay-tabs-dark",
+   "area": "new",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 33,
+    "moderate": 76,
+    "minor": 3
+   },
+   "findings": [
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"SMARTER STRINGS FOR STAR CITIZEN\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Apply Enhancements\"",
+     "why": "139x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Apply Enhancements\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Editor\"",
+     "why": "49x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Editor\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Help\"",
+     "why": "41x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Help\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Tutorial\"",
+     "why": "59x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Tutorial\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Overlay\"",
+     "why": "61x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Overlay\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"More\"",
+     "why": "57x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"More\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Windows drawn over Star Citizen: the min\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Start Overlay\"",
+     "why": "93x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Start Overlay\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Scan decoder\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Mining scan decoder\"",
+     "why": "1450x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Mining scan decoder\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Reads the scan signature under the radar\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Scan text size:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "NoScrollComboBox \"Medium\"",
+     "why": "91x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"When a watched mineral or salvage is sca\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Glow\"",
+     "why": "53x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Glow\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Flash\"",
+     "why": "55x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Flash\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Change text color\"",
+     "why": "125x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Change text color\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Bigger text\"",
+     "why": "86x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Bigger text\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Play a sound\"",
+     "why": "97x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Play a sound\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Alert sound:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Preview\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Use ASOP's live signature list\"",
+     "why": "1428x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Use ASOP's live signature list\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"The decoder reads the deposit signatures\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Drawer\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Overlay drawer\"",
+     "why": "1450x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Overlay drawer\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"A drawer docked at the screen edge, at t\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Home\"",
+     "why": "58x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Home\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Events\"",
+     "why": "62x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Events\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Loot\"",
+     "why": "50x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Loot\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Trades\"",
+     "why": "63x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Trades\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Jobs\"",
+     "why": "52x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Jobs\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Blueprints\"",
+     "why": "81x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Blueprints\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Minerals\"",
+     "why": "73x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Minerals\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Crafting\"",
+     "why": "70x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Crafting\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Drawer position:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "NoScrollComboBox \"Middle right\"",
+     "why": "111x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Drawer hotkey:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "name",
+     "impact": "serious",
+     "where": "HotkeyEdit \"\"",
+     "why": "interactive widget with no accessible name",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"\"",
+     "why": "170x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Opens and closes the drawer from the gam\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Overlay tabs\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Tab hotkeys\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Events\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Events tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Events tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Events tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Events tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Loot\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Loot tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Loot tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Loot tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Loot tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Trades\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Trades tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Trades tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Trades tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Trades tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Jobs\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Jobs tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Jobs tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Jobs tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Jobs tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Each tab can have its own hotkey: it ope\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Count how I use the overlay tabs (stays \"",
+     "why": "1450x20 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Count how I use the overlay tabs (stays \"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Writes which tabs you open and how, and \"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Export usage summary\"",
+     "why": "1450x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Export usage summary\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Blueprints from Game.log\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Mark new blueprints as owned\"",
+     "why": "1450x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Mark new blueprints as owned\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"While the overlay runs, blueprints you r\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"ASOP Terminal\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Not signed in. Sign in with your ASOP ac\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Sign in\"",
+     "why": "80x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Sign in\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Share my owned blueprints with ASOP\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Uploads your Owned list to your ASOP acc\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Show ASOP alerts on the overlay\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"While the overlay runs, a banner tells y\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "name",
+     "impact": "serious",
+     "where": "QTabBar#qt_tabwidget_tabbar \"qt_tabwidget_tabbar\"",
+     "why": "interactive widget with no accessible name",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QTabBar#qt_tabwidget_tabbar \"qt_tabwidget_tabbar\"",
+     "why": "661x27 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"v3.0.1-asop.2\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Channel: LIVE\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "duplicate-name",
+     "impact": "minor",
+     "where": "\"Home\"",
+     "why": "2 interactive widgets share this name",
+     "area": "tools"
+    },
+    {
+     "rule": "duplicate-name",
+     "impact": "minor",
+     "where": "\"Overlay\"",
+     "why": "2 interactive widgets share this name",
+     "area": "tools"
+    },
+    {
+     "rule": "duplicate-name",
+     "impact": "minor",
+     "where": "\"Help\"",
+     "why": "2 interactive widgets share this name",
+     "area": "tools"
+    }
+   ]
+  },
+  {
+   "capture": "settings-overlay-tabs-light",
+   "area": "new",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 33,
+    "moderate": 76,
+    "minor": 3
+   },
+   "findings": [
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"SMARTER STRINGS FOR STAR CITIZEN\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Apply Enhancements\"",
+     "why": "139x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Apply Enhancements\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Editor\"",
+     "why": "49x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Editor\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Help\"",
+     "why": "41x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Help\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Tutorial\"",
+     "why": "59x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Tutorial\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Overlay\"",
+     "why": "61x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Overlay\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"More\"",
+     "why": "57x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"More\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Windows drawn over Star Citizen: the min\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Start Overlay\"",
+     "why": "93x29 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Start Overlay\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Scan decoder\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Mining scan decoder\"",
+     "why": "1450x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Mining scan decoder\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Reads the scan signature under the radar\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Scan text size:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "NoScrollComboBox \"Medium\"",
+     "why": "91x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"When a watched mineral or salvage is sca\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Glow\"",
+     "why": "53x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Glow\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Flash\"",
+     "why": "55x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Flash\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Change text color\"",
+     "why": "125x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Change text color\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Bigger text\"",
+     "why": "86x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Bigger text\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Play a sound\"",
+     "why": "97x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Play a sound\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Alert sound:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Preview\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Use ASOP's live signature list\"",
+     "why": "1428x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Use ASOP's live signature list\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"The decoder reads the deposit signatures\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Drawer\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Overlay drawer\"",
+     "why": "1450x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Overlay drawer\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"A drawer docked at the screen edge, at t\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Home\"",
+     "why": "58x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Home\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Events\"",
+     "why": "62x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Events\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Loot\"",
+     "why": "50x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Loot\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Trades\"",
+     "why": "63x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Trades\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Jobs\"",
+     "why": "52x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Jobs\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Blueprints\"",
+     "why": "81x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Blueprints\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Minerals\"",
+     "why": "73x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Minerals\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Crafting\"",
+     "why": "70x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Crafting\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Drawer position:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "NoScrollComboBox \"Middle right\"",
+     "why": "111x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Drawer hotkey:\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "name",
+     "impact": "serious",
+     "where": "HotkeyEdit \"\"",
+     "why": "interactive widget with no accessible name",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"\"",
+     "why": "170x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Opens and closes the drawer from the gam\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Overlay tabs\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Tab hotkeys\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Events\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Events tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Events tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Events tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Events tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Loot\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Loot tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Loot tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Loot tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Loot tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Trades\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Trades tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Trades tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Trades tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Trades tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Jobs\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "HotkeyEdit \"Jobs tab hotkey\"",
+     "why": "170x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Set the Jobs tab hotkey\"",
+     "why": "80x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Set the Jobs tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Clear the Jobs tab hotkey\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Each tab can have its own hotkey: it ope\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Count how I use the overlay tabs (stays \"",
+     "why": "1450x20 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Count how I use the overlay tabs (stays \"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Writes which tabs you open and how, and \"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Export usage summary\"",
+     "why": "1450x23 px, under 24",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Export usage summary\"",
+     "why": "12 px logical (15 physical)",
+     "area": "new"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"Blueprints from Game.log\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QCheckBox \"Mark new blueprints as owned\"",
+     "why": "1450x20 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Mark new blueprints as owned\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"While the overlay runs, blueprints you r\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QGroupBox \"ASOP Terminal\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Not signed in. Sign in with your ASOP ac\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "serious",
+     "where": "QPushButton \"Sign in\"",
+     "why": "80x23 px, under 24",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QPushButton \"Sign in\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Share my owned blueprints with ASOP\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Uploads your Owned list to your ASOP acc\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QCheckBox \"Show ASOP alerts on the overlay\"",
+     "why": "12 px logical (15 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"While the overlay runs, a banner tells y\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "name",
+     "impact": "serious",
+     "where": "QTabBar#qt_tabwidget_tabbar \"qt_tabwidget_tabbar\"",
+     "why": "interactive widget with no accessible name",
+     "area": "tools"
+    },
+    {
+     "rule": "target-size",
+     "impact": "moderate",
+     "where": "QTabBar#qt_tabwidget_tabbar \"qt_tabwidget_tabbar\"",
+     "why": "661x27 px, under the spec's 32",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"v3.0.1-asop.2\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "text-size",
+     "impact": "moderate",
+     "where": "QLabel \"Channel: LIVE\"",
+     "why": "11 px logical (13.75 physical)",
+     "area": "tools"
+    },
+    {
+     "rule": "duplicate-name",
+     "impact": "minor",
+     "where": "\"Home\"",
+     "why": "2 interactive widgets share this name",
+     "area": "tools"
+    },
+    {
+     "rule": "duplicate-name",
+     "impact": "minor",
+     "where": "\"Overlay\"",
+     "why": "2 interactive widgets share this name",
+     "area": "tools"
+    },
+    {
+     "rule": "duplicate-name",
+     "impact": "minor",
+     "where": "\"Help\"",
+     "why": "2 interactive widgets share this name",
+     "area": "tools"
+    }
+   ]
+  },
+  {
+   "capture": "tab-events-ready-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-ready-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-ready-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-empty-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-empty-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-empty-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-loading-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-loading-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-loading-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-error-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-error-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-error-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-stale-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-stale-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-stale-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-offline-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-offline-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-offline-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-expired-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-expired-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-expired-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-needs-scope-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-needs-scope-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-needs-scope-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-signed-out-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-signed-out-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-signed-out-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-outsider-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-outsider-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-outsider-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-ready-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-ready-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-ready-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-empty-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-empty-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-empty-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-loading-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-loading-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-loading-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-error-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-error-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-error-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-stale-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-stale-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-stale-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-offline-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-offline-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-offline-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-expired-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-expired-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-expired-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-needs-scope-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-needs-scope-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-needs-scope-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-signed-out-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-signed-out-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-signed-out-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-outsider-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-outsider-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-outsider-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-waiting-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-waiting-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-waiting-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-confirm-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-confirm-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-confirm-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-picked-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-picked-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-picked-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-refused-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-refused-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-refused-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-writes-off-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-writes-off-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-writes-off-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-no-write-scope-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-no-write-scope-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-no-write-scope-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-ready-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-ready-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-ready-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-empty-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-empty-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-empty-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-loading-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-loading-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-loading-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-error-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-error-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-error-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-stale-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-stale-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-stale-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-offline-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-offline-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-offline-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-expired-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-expired-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-expired-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-needs-scope-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-needs-scope-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-needs-scope-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-signed-out-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-signed-out-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-signed-out-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-ready-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-ready-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-ready-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-empty-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-empty-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-empty-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-loading-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-loading-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-loading-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-error-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-error-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-error-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-stale-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-stale-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-stale-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-offline-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-offline-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-offline-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-expired-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-expired-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-expired-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-needs-scope-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-needs-scope-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-needs-scope-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-signed-out-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-signed-out-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-signed-out-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-outsider-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-outsider-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-outsider-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-confirm-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-confirm-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-confirm-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-taken-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-taken-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-taken-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-refused-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-refused-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-refused-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-writes-off-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-writes-off-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-writes-off-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-no-write-scope-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-no-write-scope-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-no-write-scope-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-module-off-dark-space",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-module-off-dark-hangar",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-module-off-dark-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-ready-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-empty-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-loading-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-error-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-stale-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-offline-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-expired-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-needs-scope-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-signed-out-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-events-locked-outsider-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-ready-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-empty-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-loading-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-error-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-stale-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-offline-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-expired-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-needs-scope-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-signed-out-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-locked-outsider-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-waiting-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-confirm-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-picked-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-refused-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-writes-off-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-loot-no-write-scope-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-ready-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-empty-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-loading-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-error-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-stale-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-offline-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-expired-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-needs-scope-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-trades-signed-out-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-ready-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-empty-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-loading-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-error-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-stale-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-offline-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-expired-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-needs-scope-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-signed-out-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-locked-outsider-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-confirm-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-taken-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-refused-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-writes-off-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-no-write-scope-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  },
+  {
+   "capture": "tab-jobs-module-off-light-snow",
+   "area": "overlay",
+   "focus_order_checked": true,
+   "counts": {
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0
+   },
+   "findings": []
+  }
+ ]
+}

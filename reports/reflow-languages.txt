@@ -1,0 +1,13 @@
+Reflow check: content width vs drawer viewport, per language, every tab state (offscreen, 1080p-sized drawer)
+chinese              states wider than the drawer:   0  worst +0 px  
+chinese_traditional  states wider than the drawer:   0  worst +0 px  
+english              states wider than the drawer:   0  worst +0 px  
+french               states wider than the drawer:   8  worst +8 px  jobs/stale+8, jobs/offline+8, jobs/confirm+8, events/ready+7, events/stale+7, events/offline+7
+german               states wider than the drawer:  16  worst +33 px  loot/ready+33, loot/stale+33, loot/offline+33, loot/confirm+33, loot/picked+33, loot/refused+33
+italian              states wider than the drawer:   6  worst +5 px  jobs/ready+5, jobs/stale+5, jobs/offline+5, jobs/confirm+5, jobs/taken+5, jobs/refused+5
+japanese             states wider than the drawer:   8  worst +3 px  loot/ready+3, loot/stale+3, loot/offline+3, loot/confirm+3, loot/picked+3, loot/refused+3
+korean               states wider than the drawer:   3  worst +3 px  jobs/stale+3, jobs/offline+3, jobs/confirm+3
+portuguese_br        states wider than the drawer:   0  worst +0 px  
+russian              states wider than the drawer:  12  worst +47 px  events/ready+47, events/stale+47, events/offline+47, trades/ready+44, trades/stale+44, trades/offline+44
+spanish              states wider than the drawer:   8  worst +4 px  jobs/stale+4, jobs/ready+3, jobs/offline+3, jobs/confirm+3, jobs/taken+3, jobs/refused+3
+turkish              states wider than the drawer:  14  worst +36 px  events/ready+36, events/stale+36, events/offline+36, trades/ready+20, trades/stale+20, trades/offline+20

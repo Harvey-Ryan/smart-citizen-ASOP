@@ -1,0 +1,10 @@
+Rendered contrast (after), profile 1440p
+  new: 26 text widgets measured, 2 below 4.5:1 (3:1 large), lowest 2.76
+  overlay: 3936 text widgets measured, 0 below 4.5:1 (3:1 large), lowest 5.04
+  pre-existing: 78 text widgets measured, 2 below 4.5:1 (3:1 large), lowest 2.41
+  not measured, scrolled mostly out of view: 46
+
+  [tools] settings-overlay-tabs-light: QLabel "SMARTER STRINGS FOR STAR CITIZEN" #555555 on #c8c8c8 = 4.46 (needs 4.5, 11 px)
+  [tools] settings-overlay-tabs-light: QPushButton "More" #ffffff on #a7a7a7 = 2.41 (needs 4.5, 12 px)
+  [new] settings-overlay-tabs-light: QPushButton "Set" #ededed on #8f8f8f = 2.76 (needs 4.5, 12 px)
+  [new] settings-overlay-tabs-light: QPushButton "Export usage summary" #ededed on #8f8f8f = 2.76 (needs 4.5, 12 px)

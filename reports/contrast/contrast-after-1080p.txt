@@ -1,0 +1,18 @@
+Rendered contrast (after), profile 1080p
+  new: 26 text widgets measured, 5 below 4.5:1 (3:1 large), lowest 2.81
+  overlay: 5832 text widgets measured, 0 below 4.5:1 (3:1 large), lowest 4.53
+  pre-existing: 74 text widgets measured, 7 below 4.5:1 (3:1 large), lowest 2.85
+  not measured, scrolled mostly out of view: 138
+
+  [tools] settings-overlay-tabs-dark: QPushButton "Apply Enhancements" #fdc2c2 on #a45252 = 3.5 (needs 4.5, 12 px)
+  [tools] settings-overlay-tabs-dark: QPushButton "Editor" #bfe3fe on #4781b0 = 3.11 (needs 4.5, 12 px)
+  [tools] settings-overlay-tabs-dark: QPushButton "Help" #bfe3fe on #4781b0 = 3.11 (needs 4.5, 12 px)
+  [tools] settings-overlay-tabs-dark: QPushButton "Tutorial" #bfe3fe on #4781b0 = 3.11 (needs 4.5, 12 px)
+  [tools] settings-overlay-tabs-dark: QPushButton "Overlay" #bfe3fe on #4781b0 = 3.11 (needs 4.5, 12 px)
+  [tools] settings-overlay-tabs-dark: QPushButton "More" #e5e5e5 on #878787 = 2.85 (needs 4.5, 12 px)
+  [tools] settings-overlay-tabs-light: QLabel "SMARTER STRINGS FOR STAR CITIZEN" #555555 on #c8c8c8 = 4.46 (needs 4.5, 11 px)
+  [new] settings-overlay-tabs-light: QPushButton "Set" #efefef on #8f8f8f = 2.81 (needs 4.5, 12 px)
+  [new] settings-overlay-tabs-light: QPushButton "Set" #efefef on #8f8f8f = 2.81 (needs 4.5, 12 px)
+  [new] settings-overlay-tabs-light: QPushButton "Set" #efefef on #8f8f8f = 2.81 (needs 4.5, 12 px)
+  [new] settings-overlay-tabs-light: QPushButton "Set" #efefef on #8f8f8f = 2.81 (needs 4.5, 12 px)
+  [new] settings-overlay-tabs-light: QPushButton "Export usage summary" #efefef on #8f8f8f = 2.81 (needs 4.5, 12 px)

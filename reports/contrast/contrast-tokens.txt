@@ -1,0 +1,53 @@
+Design-token pairs (src/gui/ui/tokens.py), WCAG 2.x ratio
+50 pairs, 0 below their minimum
+
+  dark  text                     on bg                            16.08  needs 4.5  ok
+  dark  text                     on surface                       14.86  needs 4.5  ok
+  dark  text                     on surface_raised                13.60  needs 4.5  ok
+  dark  text_muted               on bg                             8.92  needs 4.5  ok
+  dark  text_muted               on surface                        8.24  needs 4.5  ok
+  dark  text_muted               on surface_raised                 7.54  needs 4.5  ok
+  dark  accent                   on bg                             8.80  needs 4.5  ok
+  dark  accent                   on surface                        8.13  needs 4.5  ok
+  dark  accent                   on surface_raised                 7.44  needs 4.5  ok
+  dark  on_accent                on accent                         8.71  needs 4.5  ok
+  dark  border_strong (UI)       on bg                             4.10  needs 3.0  ok
+  dark  accent (focus ring, UI)  on bg                             8.80  needs 3.0  ok
+  dark  border_strong (UI)       on surface                        3.79  needs 3.0  ok
+  dark  accent (focus ring, UI)  on surface                        8.13  needs 3.0  ok
+  dark  border_strong (UI)       on surface_raised                 3.47  needs 3.0  ok
+  dark  accent (focus ring, UI)  on surface_raised                 7.44  needs 3.0  ok
+  dark  text                     on overlay surface over space    15.16  needs 4.5  ok
+  dark  text_muted               on overlay surface over space     8.41  needs 4.5  ok
+  dark  accent                   on overlay surface over space     8.30  needs 4.5  ok
+  dark  text                     on overlay surface over hangar   13.44  needs 4.5  ok
+  dark  text_muted               on overlay surface over hangar    7.45  needs 4.5  ok
+  dark  accent                   on overlay surface over hangar    7.35  needs 4.5  ok
+  dark  text                     on overlay surface over snow     11.30  needs 4.5  ok
+  dark  text_muted               on overlay surface over snow      6.27  needs 4.5  ok
+  dark  accent                   on overlay surface over snow      6.18  needs 4.5  ok
+  light text                     on bg                            16.60  needs 4.5  ok
+  light text                     on surface                       17.79  needs 4.5  ok
+  light text                     on surface_raised                15.70  needs 4.5  ok
+  light text_muted               on bg                             6.75  needs 4.5  ok
+  light text_muted               on surface                        7.23  needs 4.5  ok
+  light text_muted               on surface_raised                 6.38  needs 4.5  ok
+  light accent                   on bg                             5.45  needs 4.5  ok
+  light accent                   on surface                        5.84  needs 4.5  ok
+  light accent                   on surface_raised                 5.15  needs 4.5  ok
+  light on_accent                on accent                         5.84  needs 4.5  ok
+  light border_strong (UI)       on bg                             3.54  needs 3.0  ok
+  light accent (focus ring, UI)  on bg                             5.45  needs 3.0  ok
+  light border_strong (UI)       on surface                        3.79  needs 3.0  ok
+  light accent (focus ring, UI)  on surface                        5.84  needs 3.0  ok
+  light border_strong (UI)       on surface_raised                 3.35  needs 3.0  ok
+  light accent (focus ring, UI)  on surface_raised                 5.15  needs 3.0  ok
+  light text                     on overlay surface over space    14.26  needs 4.5  ok
+  light text_muted               on overlay surface over space     5.80  needs 4.5  ok
+  light accent                   on overlay surface over space     4.68  needs 4.5  ok
+  light text                     on overlay surface over hangar   15.73  needs 4.5  ok
+  light text_muted               on overlay surface over hangar    6.40  needs 4.5  ok
+  light accent                   on overlay surface over hangar    5.16  needs 4.5  ok
+  light text                     on overlay surface over snow     17.64  needs 4.5  ok
+  light text_muted               on overlay surface over snow      7.17  needs 4.5  ok
+  light accent                   on overlay surface over snow      5.79  needs 4.5  ok
