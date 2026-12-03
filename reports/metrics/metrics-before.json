@@ -1,0 +1,1702 @@
+{
+ "1080p": [
+  {
+   "capture": "main-simple-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 2,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 31
+  },
+  {
+   "capture": "main-string-editor-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-scle",
+   "min_text_phys_px": 10.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-scle",
+   "min_text_phys_px": 10.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-scle",
+   "min_text_phys_px": 10.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-dark",
+   "min_text_phys_px": 10.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-dark",
+   "min_text_phys_px": 10.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-dark",
+   "min_text_phys_px": 10.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-light",
+   "min_text_phys_px": 10.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-light",
+   "min_text_phys_px": 10.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-light",
+   "min_text_phys_px": 10.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "overlay-drawer-closed",
+   "min_text_phys_px": 0.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-blueprints",
+   "min_text_phys_px": 12.0,
+   "interactive": 3,
+   "small_targets": 2,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 4
+  },
+  {
+   "capture": "overlay-drawer-minerals",
+   "min_text_phys_px": 12.0,
+   "interactive": 4,
+   "small_targets": 3,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-crafting",
+   "min_text_phys_px": 12.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-events",
+   "min_text_phys_px": 12.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-signed_out",
+   "min_text_phys_px": 12.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-needs_permission",
+   "min_text_phys_px": 12.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 17
+  },
+  {
+   "capture": "overlay-events-loading",
+   "min_text_phys_px": 12.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 3
+  },
+  {
+   "capture": "overlay-events-offline",
+   "min_text_phys_px": 12.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "overlay-events-ready",
+   "min_text_phys_px": 12.0,
+   "interactive": 9,
+   "small_targets": 8,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 46
+  },
+  {
+   "capture": "overlay-events-stale",
+   "min_text_phys_px": 12.0,
+   "interactive": 11,
+   "small_targets": 10,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "overlay-events-empty",
+   "min_text_phys_px": 12.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 7
+  },
+  {
+   "capture": "overlay-scan-label",
+   "min_text_phys_px": 12.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-scan-label-watched",
+   "min_text_phys_px": 12.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-alert-banner",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "dialog-asop-sign-in",
+   "min_text_phys_px": 12.0,
+   "interactive": 2,
+   "small_targets": 2,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 32
+  }
+ ],
+ "1440p": [
+  {
+   "capture": "main-simple-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 2,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 31
+  },
+  {
+   "capture": "main-string-editor-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-scle",
+   "min_text_phys_px": 12.5,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-scle",
+   "min_text_phys_px": 12.5,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-scle",
+   "min_text_phys_px": 12.5,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-dark",
+   "min_text_phys_px": 12.5,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-dark",
+   "min_text_phys_px": 12.5,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-dark",
+   "min_text_phys_px": 12.5,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-light",
+   "min_text_phys_px": 12.5,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-light",
+   "min_text_phys_px": 12.5,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-light",
+   "min_text_phys_px": 12.5,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "overlay-drawer-closed",
+   "min_text_phys_px": 0.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-blueprints",
+   "min_text_phys_px": 15.0,
+   "interactive": 3,
+   "small_targets": 2,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 4
+  },
+  {
+   "capture": "overlay-drawer-minerals",
+   "min_text_phys_px": 15.0,
+   "interactive": 4,
+   "small_targets": 3,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-crafting",
+   "min_text_phys_px": 15.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-events",
+   "min_text_phys_px": 15.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-signed_out",
+   "min_text_phys_px": 15.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-needs_permission",
+   "min_text_phys_px": 15.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 17
+  },
+  {
+   "capture": "overlay-events-loading",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 3
+  },
+  {
+   "capture": "overlay-events-offline",
+   "min_text_phys_px": 15.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "overlay-events-ready",
+   "min_text_phys_px": 15.0,
+   "interactive": 9,
+   "small_targets": 8,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 46
+  },
+  {
+   "capture": "overlay-events-stale",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 10,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "overlay-events-empty",
+   "min_text_phys_px": 15.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 7
+  },
+  {
+   "capture": "overlay-scan-label",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-scan-label-watched",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-alert-banner",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "dialog-asop-sign-in",
+   "min_text_phys_px": 15.0,
+   "interactive": 2,
+   "small_targets": 2,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 32
+  }
+ ],
+ "4k": [
+  {
+   "capture": "main-simple-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 2,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 31
+  },
+  {
+   "capture": "main-string-editor-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-scle",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-scle",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-scle",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "overlay-drawer-closed",
+   "min_text_phys_px": 0.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-blueprints",
+   "min_text_phys_px": 18.0,
+   "interactive": 3,
+   "small_targets": 2,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 4
+  },
+  {
+   "capture": "overlay-drawer-minerals",
+   "min_text_phys_px": 18.0,
+   "interactive": 4,
+   "small_targets": 3,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-crafting",
+   "min_text_phys_px": 18.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-events",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-signed_out",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-needs_permission",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 17
+  },
+  {
+   "capture": "overlay-events-loading",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 3
+  },
+  {
+   "capture": "overlay-events-offline",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "overlay-events-ready",
+   "min_text_phys_px": 18.0,
+   "interactive": 9,
+   "small_targets": 8,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 46
+  },
+  {
+   "capture": "overlay-events-stale",
+   "min_text_phys_px": 18.0,
+   "interactive": 11,
+   "small_targets": 10,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "overlay-events-empty",
+   "min_text_phys_px": 18.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 7
+  },
+  {
+   "capture": "overlay-scan-label",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-scan-label-watched",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-alert-banner",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "dialog-asop-sign-in",
+   "min_text_phys_px": 18.0,
+   "interactive": 2,
+   "small_targets": 2,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 32
+  }
+ ],
+ "4k-max": [
+  {
+   "capture": "main-simple-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 2,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 31
+  },
+  {
+   "capture": "main-string-editor-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-scle",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-scle",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-scle",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "main-string-editor-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "main-config-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "main-enhancements-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "main-blueprint-tracker-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "main-overlay-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 215
+  },
+  {
+   "capture": "main-log-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "main-about-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-faq-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-legal-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "main-overlay-signed-in-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 30,
+   "small_targets": 22,
+   "unnamed": 5,
+   "focusable": 30,
+   "words": 200
+  },
+  {
+   "capture": "overlay-drawer-closed",
+   "min_text_phys_px": 0.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-blueprints",
+   "min_text_phys_px": 18.0,
+   "interactive": 3,
+   "small_targets": 2,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 4
+  },
+  {
+   "capture": "overlay-drawer-minerals",
+   "min_text_phys_px": 18.0,
+   "interactive": 4,
+   "small_targets": 3,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-crafting",
+   "min_text_phys_px": 18.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 1,
+   "words": 0
+  },
+  {
+   "capture": "overlay-drawer-events",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-signed_out",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "overlay-events-needs_permission",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 17
+  },
+  {
+   "capture": "overlay-events-loading",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 3
+  },
+  {
+   "capture": "overlay-events-offline",
+   "min_text_phys_px": 18.0,
+   "interactive": 1,
+   "small_targets": 1,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "overlay-events-ready",
+   "min_text_phys_px": 18.0,
+   "interactive": 9,
+   "small_targets": 8,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 46
+  },
+  {
+   "capture": "overlay-events-stale",
+   "min_text_phys_px": 18.0,
+   "interactive": 11,
+   "small_targets": 10,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "overlay-events-empty",
+   "min_text_phys_px": 18.0,
+   "interactive": 2,
+   "small_targets": 1,
+   "unnamed": 1,
+   "focusable": 0,
+   "words": 7
+  },
+  {
+   "capture": "overlay-scan-label",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-scan-label-watched",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 4
+  },
+  {
+   "capture": "overlay-alert-banner",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 13
+  },
+  {
+   "capture": "dialog-asop-sign-in",
+   "min_text_phys_px": 18.0,
+   "interactive": 2,
+   "small_targets": 2,
+   "unnamed": 0,
+   "focusable": 2,
+   "words": 32
+  }
+ ]
+}

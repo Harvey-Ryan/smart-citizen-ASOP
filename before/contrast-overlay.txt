@@ -1,0 +1,5 @@
+Current drawer: #0d1826 at alpha 184/255 over the game (WCAG 2.x ratio)
+space   bg=#0b131e body #d8e8f0=14.85 secondary #6FB5D0=8.17 accent #4FD7E8=10.85
+hangar  bg=#27313d body #d8e8f0=10.5 secondary #6FB5D0=5.77 accent #4FD7E8=7.67
+snow    bg=#4d5661 body #d8e8f0=5.93 secondary #6FB5D0=3.26 accent #4FD7E8=4.33
+Light theme: tagline #555555 on #C8C8C8 = 4.46 ; title #1565C0 on #C8C8C8 = 3.43

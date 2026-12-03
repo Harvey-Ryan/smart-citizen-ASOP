@@ -1,0 +1,4438 @@
+{
+ "1080p": [
+  {
+   "capture": "login-idle-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 35
+  },
+  {
+   "capture": "account-outsider-t1-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 43
+  },
+  {
+   "capture": "account-discord-busy-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 56
+  },
+  {
+   "capture": "account-old-token-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 53
+  },
+  {
+   "capture": "account-signed-out-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 54
+  },
+  {
+   "capture": "tools-string-editor-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-dark",
+   "min_text_phys_px": 10.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-dark",
+   "min_text_phys_px": 10.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-dark",
+   "min_text_phys_px": 10.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-dark",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 60
+  },
+  {
+   "capture": "account-outsider-t1-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 68
+  },
+  {
+   "capture": "account-discord-busy-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 81
+  },
+  {
+   "capture": "account-old-token-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 78
+  },
+  {
+   "capture": "account-signed-out-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 79
+  },
+  {
+   "capture": "tools-string-editor-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-light",
+   "min_text_phys_px": 10.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-light",
+   "min_text_phys_px": 10.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-light",
+   "min_text_phys_px": 10.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-light",
+   "min_text_phys_px": 11.0,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-error-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "tools-string-editor-scle",
+   "min_text_phys_px": 11.0,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-space",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-hangar",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-snow",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-space",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-hangar",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-snow",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-loading-dark-space",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-hangar",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-snow",
+   "min_text_phys_px": 18.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-empty-dark-space",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-hangar",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-snow",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-error-dark-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-stale-dark-space",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-hangar",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-snow",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-space",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-hangar",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-snow",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-expired-dark-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-space",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-hangar",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-snow",
+   "min_text_phys_px": 13.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-error-light-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-space",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-hangar",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-snow",
+   "min_text_phys_px": 15.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  }
+ ],
+ "1440p": [
+  {
+   "capture": "login-idle-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 35
+  },
+  {
+   "capture": "account-outsider-t1-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 43
+  },
+  {
+   "capture": "account-discord-busy-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 56
+  },
+  {
+   "capture": "account-old-token-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 53
+  },
+  {
+   "capture": "account-signed-out-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 54
+  },
+  {
+   "capture": "tools-string-editor-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-dark",
+   "min_text_phys_px": 12.5,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-dark",
+   "min_text_phys_px": 12.5,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-dark",
+   "min_text_phys_px": 12.5,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-dark",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 60
+  },
+  {
+   "capture": "account-outsider-t1-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 68
+  },
+  {
+   "capture": "account-discord-busy-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 81
+  },
+  {
+   "capture": "account-old-token-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 78
+  },
+  {
+   "capture": "account-signed-out-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 79
+  },
+  {
+   "capture": "tools-string-editor-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-light",
+   "min_text_phys_px": 12.5,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-light",
+   "min_text_phys_px": 12.5,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-light",
+   "min_text_phys_px": 12.5,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-light",
+   "min_text_phys_px": 13.8,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-error-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "tools-string-editor-scle",
+   "min_text_phys_px": 13.8,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-space",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-hangar",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-snow",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-space",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-hangar",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-snow",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-loading-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-empty-dark-space",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-hangar",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-snow",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-error-dark-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-stale-dark-space",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-hangar",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-snow",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-space",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-hangar",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-snow",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-expired-dark-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-space",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-hangar",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-snow",
+   "min_text_phys_px": 16.2,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-error-light-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-space",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-hangar",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-snow",
+   "min_text_phys_px": 18.8,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  }
+ ],
+ "4k": [
+  {
+   "capture": "login-idle-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 35
+  },
+  {
+   "capture": "account-outsider-t1-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 43
+  },
+  {
+   "capture": "account-discord-busy-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 56
+  },
+  {
+   "capture": "account-old-token-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 53
+  },
+  {
+   "capture": "account-signed-out-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 54
+  },
+  {
+   "capture": "tools-string-editor-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 60
+  },
+  {
+   "capture": "account-outsider-t1-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 68
+  },
+  {
+   "capture": "account-discord-busy-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 81
+  },
+  {
+   "capture": "account-old-token-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 78
+  },
+  {
+   "capture": "account-signed-out-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 79
+  },
+  {
+   "capture": "tools-string-editor-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-error-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "tools-string-editor-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-loading-dark-space",
+   "min_text_phys_px": 27.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-hangar",
+   "min_text_phys_px": 27.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-snow",
+   "min_text_phys_px": 27.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-empty-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-error-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-stale-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-expired-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-error-light-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  }
+ ],
+ "4k-max": [
+  {
+   "capture": "login-idle-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 35
+  },
+  {
+   "capture": "account-outsider-t1-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 43
+  },
+  {
+   "capture": "account-discord-busy-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 56
+  },
+  {
+   "capture": "account-old-token-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 53
+  },
+  {
+   "capture": "account-signed-out-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 54
+  },
+  {
+   "capture": "tools-string-editor-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-dark",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-dark",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-waiting-no-code-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "login-refused-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-code-expired-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "login-unreachable-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 33
+  },
+  {
+   "capture": "login-expired-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 30
+  },
+  {
+   "capture": "login-needs-scope-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-organizer-t4-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-partial-t3-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 47
+  },
+  {
+   "capture": "home-lower-rank-t2-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "home-outsider-t1-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 63
+  },
+  {
+   "capture": "home-loading-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 9
+  },
+  {
+   "capture": "home-empty-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 38
+  },
+  {
+   "capture": "home-error-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "home-stale-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-stale-empty-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 40
+  },
+  {
+   "capture": "home-offline-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-needs-scope-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 29
+  },
+  {
+   "capture": "home-discord-busy-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 48
+  },
+  {
+   "capture": "home-signed-out-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 60
+  },
+  {
+   "capture": "home-expired-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 39
+  },
+  {
+   "capture": "home-officer-t5-collapsed-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "account-officer-t5-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 60
+  },
+  {
+   "capture": "account-outsider-t1-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 68
+  },
+  {
+   "capture": "account-discord-busy-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 81
+  },
+  {
+   "capture": "account-old-token-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 78
+  },
+  {
+   "capture": "account-signed-out-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 1,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 1,
+   "words": 79
+  },
+  {
+   "capture": "tools-string-editor-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "tools-config-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 32,
+   "small_targets": 25,
+   "unnamed": 1,
+   "focusable": 32,
+   "words": 156
+  },
+  {
+   "capture": "tools-enhancements-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 58,
+   "small_targets": 43,
+   "unnamed": 8,
+   "focusable": 58,
+   "words": 188
+  },
+  {
+   "capture": "tools-blueprint-tracker-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 14,
+   "small_targets": 7,
+   "unnamed": 1,
+   "focusable": 14,
+   "words": 46
+  },
+  {
+   "capture": "tools-overlay-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 31,
+   "small_targets": 23,
+   "unnamed": 5,
+   "focusable": 31,
+   "words": 215
+  },
+  {
+   "capture": "tools-log-light",
+   "min_text_phys_px": 15.0,
+   "interactive": 11,
+   "small_targets": 4,
+   "unnamed": 1,
+   "focusable": 11,
+   "words": 14
+  },
+  {
+   "capture": "tools-about-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-faq-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "tools-legal-light",
+   "min_text_phys_px": 16.5,
+   "interactive": 7,
+   "small_targets": 0,
+   "unnamed": 1,
+   "focusable": 7,
+   "words": 10
+  },
+  {
+   "capture": "login-idle-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "login-waiting-code-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 50
+  },
+  {
+   "capture": "home-officer-t5-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "home-error-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 27
+  },
+  {
+   "capture": "tools-string-editor-scle",
+   "min_text_phys_px": 16.5,
+   "interactive": 26,
+   "small_targets": 14,
+   "unnamed": 6,
+   "focusable": 22,
+   "words": 15
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-partial-t3-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 44
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-loading-dark-space",
+   "min_text_phys_px": 27.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-hangar",
+   "min_text_phys_px": 27.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-loading-dark-snow",
+   "min_text_phys_px": 27.0,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 6
+  },
+  {
+   "capture": "drawer-home-empty-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-empty-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 35
+  },
+  {
+   "capture": "drawer-home-error-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-stale-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-stale-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-needs-scope-dark-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 28
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-discord-busy-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 45
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-signed-out-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 57
+  },
+  {
+   "capture": "drawer-home-expired-dark-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-expired-dark-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 36
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-space",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-hangar",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-officer-t5-light-snow",
+   "min_text_phys_px": 19.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 34
+  },
+  {
+   "capture": "drawer-home-error-light-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-error-light-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 24
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-space",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-hangar",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  },
+  {
+   "capture": "drawer-home-lower-rank-t2-light-snow",
+   "min_text_phys_px": 22.5,
+   "interactive": 0,
+   "small_targets": 0,
+   "unnamed": 0,
+   "focusable": 0,
+   "words": 54
+  }
+ ]
+}
